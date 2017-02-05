@@ -6,7 +6,7 @@ ttSlider is a really easy to use Javascript library for creating your own slider
 
 In order to start using the slider, you just need to create a new object like this.
 
-var mySlider = new ttSlider('tt-slider','100%','500px','#c3c3c3',4000);
+    var mySlider = new ttSlider('tt-slider','100%','500px','#c3c3c3',4000);
 
 The parameters are:
 
