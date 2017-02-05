@@ -17,9 +17,9 @@ var mySlider = new ttSlider(class of the element to transform in a slider, width
 In the HTML document you need to set the slider like this:
 
     <div class="tt-slider">
-    <div class="item">Content of the first slide</div>
-    <div class="item">Content of the second slide</div>
-    <div class="item">Content of the third slide</div>
+      <div class="item">Content of the first slide</div>
+      <div class="item">Content of the second slide</div>
+      <div class="item">Content of the third slide</div>
     </div>
 
 Notice that the class of every slide is "item". Without this class it won't be recognized as a slide.
